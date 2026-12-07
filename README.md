@@ -10,11 +10,19 @@
 
 # 👋 ¡Hola! Soy DeXon
 
-**Oskar Blázquez**
+Oskar Blázquez
 
-### Software industrial · Automatización · Infraestructura self-hosted · IA
+### Curiosidad, ingeniería y tecnología.
 
-*Construyo herramientas para resolver problemas reales.*
+*Siempre imaginando qué construir después.*
+
+<p>
+  <img alt="Software" src="https://img.shields.io/badge/Software-2563EB?style=flat-square">
+  <img alt="Automatización" src="https://img.shields.io/badge/Automatizaci%C3%B3n-0F766E?style=flat-square">
+  <img alt="Self-hosting" src="https://img.shields.io/badge/Self--hosting-E57000?style=flat-square">
+  <img alt="Inteligencia artificial" src="https://img.shields.io/badge/Inteligencia%20artificial-7C3AED?style=flat-square">
+  <img alt="Maker" src="https://img.shields.io/badge/Maker-475569?style=flat-square">
+</p>
 
 <a href="https://www.linkedin.com/in/oskar-blazquez/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white"></a>
 
