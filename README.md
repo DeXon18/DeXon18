@@ -14,15 +14,9 @@ Oskar Blázquez
 
 ### Curiosidad, ingeniería y tecnología.
 
-*Siempre imaginando qué construir después.*
+Software industrial · Automatización · Infraestructura self-hosted · IA aplicada
 
-<p>
-  <img alt="Software" src="https://img.shields.io/badge/Software-2563EB?style=flat-square">
-  <img alt="Automatización" src="https://img.shields.io/badge/Automatizaci%C3%B3n-0F766E?style=flat-square">
-  <img alt="Self-hosting" src="https://img.shields.io/badge/Self--hosting-E57000?style=flat-square">
-  <img alt="Inteligencia artificial" src="https://img.shields.io/badge/Inteligencia%20artificial-7C3AED?style=flat-square">
-  <img alt="Maker" src="https://img.shields.io/badge/Maker-475569?style=flat-square">
-</p>
+*Siempre imaginando qué construir después.*
 
 <a href="https://www.linkedin.com/in/oskar-blazquez/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white"></a>
 
@@ -55,51 +49,56 @@ Lo que más disfruto es ver cómo una idea se convierte en una herramienta que a
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/DeXon18/Proxmox-Tool-Suite">🖥️ Proxmox Tool Suite</a></h3>
-      <p>Menú interactivo para administrar contenedores LXC y realizar tareas de mantenimiento de Proxmox VE.</p>
+      <p>Herramientas interactivas para administrar contenedores LXC y automatizar tareas de mantenimiento de Proxmox VE.</p>
       <p><img alt="Bash" src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&amp;logo=gnubash&amp;logoColor=white"> <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&amp;logo=linux&amp;logoColor=black"> <img alt="Proxmox VE" src="https://img.shields.io/badge/Proxmox%20VE-E57000?style=flat-square&amp;logo=proxmox&amp;logoColor=white"></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/DeXon18/DX-Composite-Manager">🔐 DX Composite Manager</a></h3>
-      <p>Herramientas para obtener identificadores de máquina utilizados en licencias de software industrial, con utilidades para usuarios y soporte técnico.</p>
+      <p>Herramientas para obtener identificadores de máquina utilizados en sistemas de licencias industriales.</p>
       <p><img alt="PowerShell" src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&amp;logo=powershell&amp;logoColor=white"> <img alt="Bash" src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&amp;logo=gnubash&amp;logoColor=white"> <img alt="Batch" src="https://img.shields.io/badge/Batch-4D4D4D?style=flat-square&amp;logoColor=white"></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/DeXon18/ATS-License-Switch">🔄 ATS License Switch</a></h3>
-      <p>Utilidad de ATS Global Spain para cambiar entre servidores de licencias locales y cloud de Designcenter NX y Simcenter 3D.</p>
+      <p>Utilidad de ATS Global Spain para gestionar el cambio entre servidores de licencias locales y cloud de Designcenter NX y Simcenter 3D.</p>
       <p><img alt="PowerShell" src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&amp;logo=powershell&amp;logoColor=white"> <img alt="Windows" src="https://img.shields.io/badge/Windows-0078D4?style=flat-square&amp;logoColor=white"> <img alt="Siemens" src="https://img.shields.io/badge/Siemens-009999?style=flat-square&amp;logo=siemens&amp;logoColor=white"></p>
     </td>
   </tr>
 </table>
 
-Estos repositorios incluyen proyectos propios y herramientas desarrolladas en el contexto de mi actividad profesional.
+<sub>Proyectos propios y herramientas desarrolladas en el contexto de mi actividad profesional.</sub>
 
 ---
 
 ## 🧪 Mi taller de proyectos
 
-Aquí es donde experimento, pruebo ideas y construyo mis propios proyectos. Algunos están en uso y otros siguen tomando forma. Sus repositorios son privados.
+Mi espacio de investigación, desarrollo y experimentación tecnológica. Proyectos propios que evolucionan a partir de necesidades reales y nuevas ideas.
 
 <table>
   <tr>
-    <td width="33%" valign="top">
-      <h3>📊 WTR Dashboard</h3>
-      <p>Plataforma de observabilidad para infraestructura self-hosted sobre Proxmox VE. Integra telemetría de virtualización, almacenamiento ZFS, copias de seguridad, red y disponibilidad de servicios mediante una API centralizada de solo lectura. Implementa caché de métricas, históricos de rendimiento y un sistema unificado de alertas operativas, con un backend Python/FastAPI y un panel web de monitorización.</p>
-      <p><img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white"> <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&amp;logo=fastapi&amp;logoColor=white"> <img alt="Proxmox VE" src="https://img.shields.io/badge/Proxmox%20VE-E57000?style=flat-square&amp;logo=proxmox&amp;logoColor=white"> <img alt="Observabilidad" src="https://img.shields.io/badge/Observabilidad-2563EB?style=flat-square&amp;logoColor=white"></p>
-      <p>🔒 <sub>Repositorio privado</sub></p>
-    </td>
-    <td width="33%" valign="top">
+    <td colspan="2" width="100%" valign="top">
       <h3>🧠 DeXon AI Memory</h3>
-      <p>Arquitectura de memoria externa persistente y compartida entre asistentes de IA, independiente del modelo. Implementa recuperación selectiva de contexto, persistencia de decisiones y conocimiento, separación entre estado vigente e histórico y continuidad entre sesiones. Basada en Git, Markdown y protocolos de colaboración multiagente, con trazabilidad de cambios, auditoría y consolidación del conocimiento.</p>
+      <p><sub>Proyecto principal</sub></p>
+      <p>Arquitectura de memoria externa persistente y compartida entre asistentes de IA, independiente del modelo.</p>
+      <p>Diseñada para recuperar contexto entre sesiones, conservar decisiones y aprendizajes, y facilitar la colaboración multiagente mediante Git, Markdown y protocolos de trabajo compartidos.</p>
+      <p>Integra gestión del conocimiento, trazabilidad de cambios, auditoría y consolidación de información.</p>
       <p><img alt="Multiagente" src="https://img.shields.io/badge/Multiagente-7C3AED?style=flat-square&amp;logoColor=white"> <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat-square&amp;logo=git&amp;logoColor=white"> <img alt="GitHub" src="https://img.shields.io/badge/GitHub-24292F?style=flat-square&amp;logo=github&amp;logoColor=white"> <img alt="Markdown" src="https://img.shields.io/badge/Markdown-353535?style=flat-square&amp;logo=markdown&amp;logoColor=white"></p>
-      <p>🔒 <sub>Repositorio privado</sub></p>
+      <p>🟢 <sub>En uso y evolución</sub> · 🔒 <sub>Repositorio privado</sub></p>
     </td>
-    <td width="33%" valign="top">
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📊 WTR Dashboard</h3>
+      <p>Plataforma de observabilidad para infraestructura self-hosted sobre Proxmox VE. Centraliza telemetría, almacenamiento, copias de seguridad y disponibilidad de servicios mediante una API de solo lectura. Incorpora históricos de rendimiento y alertas operativas.</p>
+      <p><img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white"> <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&amp;logo=fastapi&amp;logoColor=white"> <img alt="Proxmox VE" src="https://img.shields.io/badge/Proxmox%20VE-E57000?style=flat-square&amp;logo=proxmox&amp;logoColor=white"> <img alt="Observabilidad" src="https://img.shields.io/badge/Observabilidad-2563EB?style=flat-square&amp;logoColor=white"></p>
+      <p>🟢 <sub>En uso y evolución</sub> · 🔒 <sub>Repositorio privado</sub></p>
+    </td>
+    <td width="50%" valign="top">
       <h3>⚡ GeekStark</h3>
-      <p>Proyecto de plataforma editorial digital independiente centrada en ciencia, ingeniería y tecnología. Su diseño combina investigación asistida por IA, verificación de fuentes primarias y revisión editorial humana. Plantea una arquitectura de contenidos con distintos niveles de profundidad técnica y distribución multicanal, diferenciando evidencia científica, experimentación e ideas de futuro. Actualmente en desarrollo.</p>
+      <p>Proyecto de plataforma editorial independiente centrada en ciencia, ingeniería y tecnología. Combina investigación asistida por IA, verificación de fuentes y revisión humana, con una propuesta de divulgación que distingue evidencia, experimentación e ideas de futuro.</p>
       <p><img alt="Tecnología" src="https://img.shields.io/badge/Tecnolog%C3%ADa-2563EB?style=flat-square&amp;logoColor=white"> <img alt="Divulgación" src="https://img.shields.io/badge/Divulgaci%C3%B3n-0F766E?style=flat-square&amp;logoColor=white"> <img alt="IA" src="https://img.shields.io/badge/IA-7C3AED?style=flat-square&amp;logoColor=white"> <img alt="Investigación" src="https://img.shields.io/badge/Investigaci%C3%B3n-475569?style=flat-square&amp;logoColor=white"></p>
-      <p>🔒 <sub>Repositorio privado</sub></p>
+      <p>🟡 <sub>En desarrollo</sub> · 🔒 <sub>Repositorio privado</sub></p>
     </td>
   </tr>
 </table>
@@ -156,8 +155,8 @@ Aquí es donde experimento, pruebo ideas y construyo mis propios proyectos. Algu
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>🧠 Inteligencia artificial y sistemas multiagente</h3>
-      <p>Colaboración, persistencia del conocimiento e ingeniería de contexto.</p>
+      <h3>🧠 IA y sistemas multiagente</h3>
+      <p>Colaboración, memoria e ingeniería de contexto.</p>
       <p>
         <img alt="OpenAI" src="https://img.shields.io/badge/OpenAI-343434?style=flat-square&amp;logoColor=white">
         <img alt="Claude" src="https://img.shields.io/badge/Claude-B56A47?style=flat-square&amp;logo=claude&amp;logoColor=white">
@@ -172,7 +171,7 @@ Aquí es donde experimento, pruebo ideas y construyo mis propios proyectos. Algu
   <tr>
     <td width="50%" valign="top">
       <h3>🏭 Software industrial</h3>
-      <p>Soluciones y herramientas para entornos de ingeniería.</p>
+      <p>Soluciones para entornos de ingeniería.</p>
       <p>
         <img alt="Siemens" src="https://img.shields.io/badge/Siemens-009999?style=flat-square&amp;logo=siemens&amp;logoColor=white">
         <img alt="Designcenter NX" src="https://img.shields.io/badge/Designcenter%20NX-009999?style=flat-square">
@@ -181,10 +180,10 @@ Aquí es donde experimento, pruebo ideas y construyo mis propios proyectos. Algu
         <img alt="FlexNet" src="https://img.shields.io/badge/FlexNet-4B5563?style=flat-square">
         <img alt="Solid Edge" src="https://img.shields.io/badge/Solid%20Edge-009999?style=flat-square">
         <img alt="Teamcenter" src="https://img.shields.io/badge/Teamcenter-009999?style=flat-square">
-        <img alt="VI-GRADE" src="https://img.shields.io/badge/VI--GRADE-005F87?style=flat-square">
+        <img alt="VI-grade" src="https://img.shields.io/badge/VI--grade-005F87?style=flat-square">
         <img alt="NPro" src="https://img.shields.io/badge/NPro-475569?style=flat-square">
-        <img alt="STAR CCM+" src="https://img.shields.io/badge/STAR%20CCM%2B-005F87?style=flat-square">
-        <img alt="Amesim" src="https://img.shields.io/badge/Amesim-005F87?style=flat-square">
+        <img alt="Simcenter STAR-CCM+" src="https://img.shields.io/badge/Simcenter%20STAR--CCM%2B-005F87?style=flat-square">
+        <img alt="Simcenter Amesim" src="https://img.shields.io/badge/Simcenter%20Amesim-005F87?style=flat-square">
       </p>
     </td>
     <td width="50%" valign="top">
@@ -207,9 +206,9 @@ Aquí es donde experimento, pruebo ideas y construyo mis propios proyectos. Algu
 ## 🧠 Mi filosofía
 
 > «Si algo es útil para ti, probablemente también lo sea para alguien más.
-> Hazlo bien desde el principio, porque siempre fue primero para ti.»
+> Por eso merece la pena hacerlo bien desde el principio.»
 
-Me gusta entender cómo funcionan las cosas, experimentar y aprender de los fallos. Intento que cada herramienta que publico tenga una finalidad clara, esté documentada y pueda utilizarse sin tener que adivinar cómo funciona.
+Me gusta entender, experimentar y aprender de los fallos. Intento construir herramientas útiles, documentadas y que puedan mantenerse y evolucionar con el tiempo.
 
 ---
 
