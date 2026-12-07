@@ -139,10 +139,10 @@ Me gusta entender cómo funcionan las cosas, experimentar y aprender de los fall
 
 <div align="center">
 
-**DeXon**
+<h3>DeXon</h3>
 
-*Always building. Always learning.*
+<p><em>Always building. Always learning.</em></p>
 
-<sub>Construyendo desde España 🇪🇸</sub>
+<img alt="Construyendo desde España 🇪🇸" src="https://img.shields.io/badge/Construyendo%20desde-Espa%C3%B1a%20%F0%9F%87%AA%F0%9F%87%B8-F1BF00?style=flat-square&amp;labelColor=AA151B">
 
 </div>
