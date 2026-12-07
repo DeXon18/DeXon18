@@ -24,9 +24,15 @@
 
 ## 💻 Sobre mí
 
-Mi día a día está entre el desarrollo de software, el soporte técnico de ingeniería y la automatización. Trabajo con herramientas para gestionar licencias industriales, simplificar procedimientos de soporte y eliminar tareas que no deberían seguir haciéndose a mano.
+Trabajo en el ámbito del software industrial, combinando soporte técnico especializado, desarrollo de aplicaciones y automatización de procesos. Desarrollo herramientas para la gestión y auditoría de licencias, el diagnóstico técnico y la mejora de los procedimientos de trabajo en entornos de ingeniería.
 
-Fuera del trabajo, sigo haciendo prácticamente lo mismo: servidores, programación, domótica, inteligencia artificial y algún que otro experimento que termina convirtiéndose en un proyecto.
+En mis proyectos personales, diseño y mantengo infraestructura self-hosted, trabajo con virtualización, redes, almacenamiento, contenedores y sistemas de monitorización. Presto especial atención a la seguridad, la integridad de los datos y la capacidad de recuperación ante fallos.
+
+Actualmente, una de mis principales áreas de investigación es la inteligencia artificial aplicada a los sistemas multiagente, la ingeniería de contexto, las arquitecturas de memoria persistente y la colaboración entre humanos y asistentes de IA.
+
+También disfruto experimentando con hardware, impresión 3D, domótica y electrónica. Me gusta conectar tecnologías que aparentemente no tienen relación y descubrir qué podemos construir con ellas.
+
+Soy curioso, autodidacta y partidario de aprender experimentando. Me interesa entender por qué funcionan las cosas, cómo pueden fallar y qué podemos hacer para mejorarlas.
 
 Lo que más disfruto es ver cómo una idea se convierte en una herramienta que alguien utiliza de verdad.
 
