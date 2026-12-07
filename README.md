@@ -59,37 +59,32 @@ Estos repositorios incluyen proyectos propios y herramientas desarrolladas en el
 
 ---
 
-## 🏠 Mi infraestructura · WTR-Core
-
-Mantengo mi propia infraestructura self-hosted sobre **Proxmox VE**. No es un laboratorio de montar algo durante una tarde y apagarlo después: son servicios reales que utilizo a diario.
-
-```mermaid
-flowchart TD
-    W["WTR-Core · Proxmox VE"] --> V["Virtualización · LXC y VM"]
-    W --> Z["Almacenamiento · ZFS"]
-    W --> B["Protección · Proxmox Backup Server"]
-    V --> D["Docker y servicios"]
-    D --> S["Domótica · Automatización · Multimedia · DNS"]
-    W --> R["Acceso remoto y publicación de servicios"]
-```
-
-<sub>Esquema conceptual de las áreas del laboratorio, no de su topología de red.</sub>
-
-Entre las herramientas que utilizo están Home Assistant, n8n, Immich, Plex, Pi-hole, Cloudflare Tunnel y Tailscale.
-
-También me ha tocado hacer la parte menos vistosa: recuperar servicios después de un fallo de almacenamiento, evacuar contenedores, aislar un pool ZFS dañado y validar copias y restauraciones antes de devolver los servicios a producción.
-
-Me gusta que las cosas funcionen sin tener que estar encima. Si necesito intervenir continuamente, algo está mal planteado.
-
----
-
 ## 🧪 Mi taller de proyectos
 
-Además de lo que publico en GitHub, trabajo en proyectos propios de monitorización, desarrollo web, automatización e integración de inteligencia artificial.
+Aquí es donde experimento, pruebo ideas y construyo mis propios proyectos. Algunos están en uso y otros siguen tomando forma. Sus repositorios son privados.
 
-También desarrollo herramientas internas para soporte técnico, entre ellas utilidades de consulta y diagnóstico de licencias FlexNet y Siemens.
-
-Parte de ese trabajo permanece en repositorios privados. Prefiero mantenerlo así cuando el código, los datos o el contexto del proyecto no son públicos.
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>📊 WTR Dashboard</h3>
+      <p>Panel de monitorización que reúne el estado de Proxmox, los recursos, el almacenamiento y los servicios de mi infraestructura en una sola interfaz.</p>
+      <p><code>Python</code> · <code>FastAPI</code> · <code>Proxmox VE</code></p>
+      <p>🔒 <sub>Repositorio privado</sub></p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>🧠 DeXon AI Memory</h3>
+      <p>Sistema de memoria persistente y versionada para que los asistentes de IA puedan recuperar contexto, decisiones y aprendizajes entre conversaciones.</p>
+      <p><code>IA</code> · <code>GitHub</code> · <code>Markdown</code></p>
+      <p>🔒 <sub>Repositorio privado</sub></p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>⚡ GeekStark</h3>
+      <p>Revista digital independiente de curiosidad tecnológica, con mentalidad de inventor. Un espacio para investigar tecnologías reales e imaginar lo que todavía no existe.</p>
+      <p><code>Tecnología</code> · <code>Divulgación</code> · <code>IA</code></p>
+      <p>🔒 <sub>Repositorio privado</sub></p>
+    </td>
+  </tr>
+</table>
 
 ---
 
