@@ -33,24 +33,24 @@ Lo que más disfruto es ver cómo una idea se convierte en una herramienta que a
     <td width="50%" valign="top">
       <h3><a href="https://github.com/DeXon18/DX-License-Manager">🛡️ DX License Manager</a></h3>
       <p>Portal web para centralizar la gestión técnica y la auditoría de licencias industriales de Siemens y Moldex3D.</p>
-      <p><code>Laravel</code> · <code>PHP</code> · <code>MariaDB</code> · <code>n8n</code></p>
+      <p><img alt="Laravel" src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&amp;logo=laravel&amp;logoColor=white"> <img alt="PHP" src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&amp;logo=php&amp;logoColor=white"> <img alt="MariaDB" src="https://img.shields.io/badge/MariaDB-003545?style=flat-square&amp;logo=mariadb&amp;logoColor=white"> <img alt="n8n" src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&amp;logo=n8n&amp;logoColor=white"></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/DeXon18/Proxmox-Tool-Suite">🖥️ Proxmox Tool Suite</a></h3>
       <p>Menú interactivo para administrar contenedores LXC y realizar tareas de mantenimiento de Proxmox VE.</p>
-      <p><code>Bash</code> · <code>Linux</code> · <code>Proxmox VE</code></p>
+      <p><img alt="Bash" src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&amp;logo=gnubash&amp;logoColor=white"> <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&amp;logo=linux&amp;logoColor=black"> <img alt="Proxmox VE" src="https://img.shields.io/badge/Proxmox%20VE-E57000?style=flat-square&amp;logo=proxmox&amp;logoColor=white"></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/DeXon18/DX-Composite-Manager">🔐 DX Composite Manager</a></h3>
       <p>Herramientas para obtener identificadores de máquina utilizados en licencias de software industrial, con utilidades para usuarios y soporte técnico.</p>
-      <p><code>PowerShell</code> · <code>Bash</code> · <code>Batch</code></p>
+      <p><img alt="PowerShell" src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&amp;logo=powershell&amp;logoColor=white"> <img alt="Bash" src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&amp;logo=gnubash&amp;logoColor=white"> <img alt="Batch" src="https://img.shields.io/badge/Batch-4D4D4D?style=flat-square&amp;logoColor=white"></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/DeXon18/ATS-License-Switch">🔄 ATS License Switch</a></h3>
       <p>Utilidad de ATS Global Spain para cambiar entre servidores de licencias locales y cloud de Designcenter NX y Simcenter 3D.</p>
-      <p><code>PowerShell</code> · <code>Windows</code> · <code>Siemens</code></p>
+      <p><img alt="PowerShell" src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&amp;logo=powershell&amp;logoColor=white"> <img alt="Windows" src="https://img.shields.io/badge/Windows-0078D4?style=flat-square&amp;logoColor=white"> <img alt="Siemens" src="https://img.shields.io/badge/Siemens-009999?style=flat-square&amp;logo=siemens&amp;logoColor=white"></p>
     </td>
   </tr>
 </table>
@@ -68,19 +68,19 @@ Aquí es donde experimento, pruebo ideas y construyo mis propios proyectos. Algu
     <td width="33%" valign="top">
       <h3>📊 WTR Dashboard</h3>
       <p>Panel de monitorización que reúne el estado de Proxmox, los recursos, el almacenamiento y los servicios de mi infraestructura en una sola interfaz.</p>
-      <p><code>Python</code> · <code>FastAPI</code> · <code>Proxmox VE</code></p>
+      <p><img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white"> <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&amp;logo=fastapi&amp;logoColor=white"> <img alt="Proxmox VE" src="https://img.shields.io/badge/Proxmox%20VE-E57000?style=flat-square&amp;logo=proxmox&amp;logoColor=white"></p>
       <p>🔒 <sub>Repositorio privado</sub></p>
     </td>
     <td width="33%" valign="top">
       <h3>🧠 DeXon AI Memory</h3>
       <p>Sistema de memoria persistente y versionada para que los asistentes de IA puedan recuperar contexto, decisiones y aprendizajes entre conversaciones.</p>
-      <p><code>IA</code> · <code>GitHub</code> · <code>Markdown</code></p>
+      <p><img alt="IA" src="https://img.shields.io/badge/IA-7C3AED?style=flat-square&amp;logoColor=white"> <img alt="GitHub" src="https://img.shields.io/badge/GitHub-24292F?style=flat-square&amp;logo=github&amp;logoColor=white"> <img alt="Markdown" src="https://img.shields.io/badge/Markdown-353535?style=flat-square&amp;logo=markdown&amp;logoColor=white"></p>
       <p>🔒 <sub>Repositorio privado</sub></p>
     </td>
     <td width="33%" valign="top">
       <h3>⚡ GeekStark</h3>
       <p>Revista digital independiente de curiosidad tecnológica, con mentalidad de inventor. Un espacio para investigar tecnologías reales e imaginar lo que todavía no existe.</p>
-      <p><code>Tecnología</code> · <code>Divulgación</code> · <code>IA</code></p>
+      <p><img alt="Tecnología" src="https://img.shields.io/badge/Tecnolog%C3%ADa-2563EB?style=flat-square&amp;logoColor=white"> <img alt="Divulgación" src="https://img.shields.io/badge/Divulgaci%C3%B3n-0F766E?style=flat-square&amp;logoColor=white"> <img alt="IA" src="https://img.shields.io/badge/IA-7C3AED?style=flat-square&amp;logoColor=white"></p>
       <p>🔒 <sub>Repositorio privado</sub></p>
     </td>
   </tr>
