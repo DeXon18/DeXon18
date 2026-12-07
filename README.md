@@ -67,8 +67,8 @@ Aquí es donde experimento, pruebo ideas y construyo mis propios proyectos. Algu
   <tr>
     <td width="33%" valign="top">
       <h3>📊 WTR Dashboard</h3>
-      <p>Panel de monitorización que reúne el estado de Proxmox, los recursos, el almacenamiento y los servicios de mi infraestructura en una sola interfaz.</p>
-      <p><img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white"> <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&amp;logo=fastapi&amp;logoColor=white"> <img alt="Proxmox VE" src="https://img.shields.io/badge/Proxmox%20VE-E57000?style=flat-square&amp;logo=proxmox&amp;logoColor=white"></p>
+      <p>Plataforma de observabilidad para infraestructura self-hosted sobre Proxmox VE. Integra telemetría de virtualización, almacenamiento ZFS, copias de seguridad, red y disponibilidad de servicios mediante una API centralizada de solo lectura. Implementa caché de métricas, históricos de rendimiento y un sistema unificado de alertas operativas, con un backend Python/FastAPI y un panel web de monitorización.</p>
+      <p><img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white"> <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&amp;logo=fastapi&amp;logoColor=white"> <img alt="Proxmox VE" src="https://img.shields.io/badge/Proxmox%20VE-E57000?style=flat-square&amp;logo=proxmox&amp;logoColor=white"> <img alt="Observabilidad" src="https://img.shields.io/badge/Observabilidad-2563EB?style=flat-square&amp;logoColor=white"></p>
       <p>🔒 <sub>Repositorio privado</sub></p>
     </td>
     <td width="33%" valign="top">
@@ -79,8 +79,8 @@ Aquí es donde experimento, pruebo ideas y construyo mis propios proyectos. Algu
     </td>
     <td width="33%" valign="top">
       <h3>⚡ GeekStark</h3>
-      <p>Revista digital independiente de curiosidad tecnológica, con mentalidad de inventor. Un espacio para investigar tecnologías reales e imaginar lo que todavía no existe.</p>
-      <p><img alt="Tecnología" src="https://img.shields.io/badge/Tecnolog%C3%ADa-2563EB?style=flat-square&amp;logoColor=white"> <img alt="Divulgación" src="https://img.shields.io/badge/Divulgaci%C3%B3n-0F766E?style=flat-square&amp;logoColor=white"> <img alt="IA" src="https://img.shields.io/badge/IA-7C3AED?style=flat-square&amp;logoColor=white"></p>
+      <p>Proyecto de plataforma editorial digital independiente centrada en ciencia, ingeniería y tecnología. Su diseño combina investigación asistida por IA, verificación de fuentes primarias y revisión editorial humana. Plantea una arquitectura de contenidos con distintos niveles de profundidad técnica y distribución multicanal, diferenciando evidencia científica, experimentación e ideas de futuro. Actualmente en desarrollo.</p>
+      <p><img alt="Tecnología" src="https://img.shields.io/badge/Tecnolog%C3%ADa-2563EB?style=flat-square&amp;logoColor=white"> <img alt="Divulgación" src="https://img.shields.io/badge/Divulgaci%C3%B3n-0F766E?style=flat-square&amp;logoColor=white"> <img alt="IA" src="https://img.shields.io/badge/IA-7C3AED?style=flat-square&amp;logoColor=white"> <img alt="Investigación" src="https://img.shields.io/badge/Investigaci%C3%B3n-475569?style=flat-square&amp;logoColor=white"></p>
       <p>🔒 <sub>Repositorio privado</sub></p>
     </td>
   </tr>
