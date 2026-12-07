@@ -73,8 +73,8 @@ Aquí es donde experimento, pruebo ideas y construyo mis propios proyectos. Algu
     </td>
     <td width="33%" valign="top">
       <h3>🧠 DeXon AI Memory</h3>
-      <p>Sistema de memoria persistente y versionada para que los asistentes de IA puedan recuperar contexto, decisiones y aprendizajes entre conversaciones.</p>
-      <p><img alt="IA" src="https://img.shields.io/badge/IA-7C3AED?style=flat-square&amp;logoColor=white"> <img alt="GitHub" src="https://img.shields.io/badge/GitHub-24292F?style=flat-square&amp;logo=github&amp;logoColor=white"> <img alt="Markdown" src="https://img.shields.io/badge/Markdown-353535?style=flat-square&amp;logo=markdown&amp;logoColor=white"></p>
+      <p>Arquitectura de memoria externa persistente y compartida entre asistentes de IA, independiente del modelo. Implementa recuperación selectiva de contexto, persistencia de decisiones y conocimiento, separación entre estado vigente e histórico y continuidad entre sesiones. Basada en Git, Markdown y protocolos de colaboración multiagente, con trazabilidad de cambios, auditoría y consolidación del conocimiento.</p>
+      <p><img alt="Multiagente" src="https://img.shields.io/badge/Multiagente-7C3AED?style=flat-square&amp;logoColor=white"> <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat-square&amp;logo=git&amp;logoColor=white"> <img alt="GitHub" src="https://img.shields.io/badge/GitHub-24292F?style=flat-square&amp;logo=github&amp;logoColor=white"> <img alt="Markdown" src="https://img.shields.io/badge/Markdown-353535?style=flat-square&amp;logo=markdown&amp;logoColor=white"></p>
       <p>🔒 <sub>Repositorio privado</sub></p>
     </td>
     <td width="33%" valign="top">
