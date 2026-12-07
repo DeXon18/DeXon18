@@ -10,9 +10,13 @@
 
 # 👋 ¡Hola! Soy DeXon
 
-### Software industrial · Automatización · Self-hosting
+**Oskar Blázquez**
+
+### Software industrial · Automatización · Infraestructura self-hosted · IA
 
 *Construyo herramientas para resolver problemas reales.*
+
+<a href="https://www.linkedin.com/in/oskar-blazquez/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white"></a>
 
 </div>
 
@@ -98,6 +102,12 @@ Aquí es donde experimento, pruebo ideas y construyo mis propios proyectos. Algu
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Markdown](https://img.shields.io/badge/Markdown-353535?style=flat-square&logo=markdown&logoColor=white)
 
 **Sistemas e infraestructura**
 
@@ -117,6 +127,16 @@ Aquí es donde experimento, pruebo ideas y construyo mis propios proyectos. Algu
 ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-FF4438?style=flat-square&logo=redis&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+**Inteligencia artificial y sistemas multiagente**
+
+![OpenAI](https://img.shields.io/badge/OpenAI-343434?style=flat-square&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-B56A47?style=flat-square&logo=claude&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-555555?style=flat-square&logoColor=white)
+![Multi-Agent Systems](https://img.shields.io/badge/Multi--Agent%20Systems-7C3AED?style=flat-square&logoColor=white)
+![Context Engineering](https://img.shields.io/badge/Context%20Engineering-2563EB?style=flat-square&logoColor=white)
+![AI Memory](https://img.shields.io/badge/AI%20Memory-0F766E?style=flat-square&logoColor=white)
 
 **Software industrial**
 
