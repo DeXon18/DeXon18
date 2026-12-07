@@ -108,57 +108,99 @@ Aquí es donde experimento, pruebo ideas y construyo mis propios proyectos. Algu
 
 ## 🛠️ Tecnologías y herramientas
 
-**Desarrollo y scripting**
-
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Markdown](https://img.shields.io/badge/Markdown-353535?style=flat-square&logo=markdown&logoColor=white)
-
-**Sistemas e infraestructura**
-
-![Proxmox VE](https://img.shields.io/badge/Proxmox%20VE-E57000?style=flat-square&logo=proxmox&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Debian](https://img.shields.io/badge/Debian-A81D33?style=flat-square&logo=debian&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![OpenZFS](https://img.shields.io/badge/OpenZFS-2C5BB4?style=flat-square&logo=openzfs&logoColor=white)
-![PBS](https://img.shields.io/badge/Proxmox%20Backup%20Server-E57000?style=flat-square&logo=proxmox&logoColor=white)
-![Tailscale](https://img.shields.io/badge/Tailscale-242424?style=flat-square&logo=tailscale&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-
-**Automatización y datos**
-
-![Home Assistant](https://img.shields.io/badge/Home%20Assistant-18BCF2?style=flat-square&logo=homeassistant&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-FF4438?style=flat-square&logo=redis&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-
-**Inteligencia artificial y sistemas multiagente**
-
-![OpenAI](https://img.shields.io/badge/OpenAI-343434?style=flat-square&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-B56A47?style=flat-square&logo=claude&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-555555?style=flat-square&logoColor=white)
-![Multi-Agent Systems](https://img.shields.io/badge/Multi--Agent%20Systems-7C3AED?style=flat-square&logoColor=white)
-![Context Engineering](https://img.shields.io/badge/Context%20Engineering-2563EB?style=flat-square&logoColor=white)
-![AI Memory](https://img.shields.io/badge/AI%20Memory-0F766E?style=flat-square&logoColor=white)
-
-**Software industrial**
-
-![Siemens](https://img.shields.io/badge/Siemens-009999?style=flat-square&logo=siemens&logoColor=white)
-![Designcenter NX](https://img.shields.io/badge/Designcenter%20NX-009999?style=flat-square)
-![Simcenter 3D](https://img.shields.io/badge/Simcenter%203D-005F87?style=flat-square)
-![Moldex3D](https://img.shields.io/badge/Moldex3D-ED1C24?style=flat-square)
-![FlexNet](https://img.shields.io/badge/FlexNet-4B5563?style=flat-square)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>💻 Desarrollo y scripting</h3>
+      <p>Aplicaciones, herramientas y desarrollo web.</p>
+      <p>
+        <img alt="PowerShell" src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&amp;logo=powershell&amp;logoColor=white">
+        <img alt="Bash" src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&amp;logo=gnubash&amp;logoColor=white">
+        <img alt="PHP" src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&amp;logo=php&amp;logoColor=white">
+        <img alt="Laravel" src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&amp;logo=laravel&amp;logoColor=white">
+        <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&amp;logo=javascript&amp;logoColor=black">
+        <img alt="Node.js" src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&amp;logo=nodedotjs&amp;logoColor=white">
+        <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white">
+        <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&amp;logo=fastapi&amp;logoColor=white">
+        <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&amp;logo=html5&amp;logoColor=white">
+        <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&amp;logo=css&amp;logoColor=white">
+        <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat-square&amp;logo=git&amp;logoColor=white">
+        <img alt="Markdown" src="https://img.shields.io/badge/Markdown-353535?style=flat-square&amp;logo=markdown&amp;logoColor=white">
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🖥️ Sistemas e infraestructura</h3>
+      <p>Virtualización, almacenamiento y servicios self-hosted.</p>
+      <p>
+        <img alt="Proxmox VE" src="https://img.shields.io/badge/Proxmox%20VE-E57000?style=flat-square&amp;logo=proxmox&amp;logoColor=white">
+        <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&amp;logo=linux&amp;logoColor=black">
+        <img alt="Debian" src="https://img.shields.io/badge/Debian-A81D33?style=flat-square&amp;logo=debian&amp;logoColor=white">
+        <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&amp;logo=docker&amp;logoColor=white">
+        <img alt="OpenZFS" src="https://img.shields.io/badge/OpenZFS-2C5BB4?style=flat-square&amp;logo=openzfs&amp;logoColor=white">
+        <img alt="PBS" src="https://img.shields.io/badge/Proxmox%20Backup%20Server-E57000?style=flat-square&amp;logo=proxmox&amp;logoColor=white">
+        <img alt="Tailscale" src="https://img.shields.io/badge/Tailscale-242424?style=flat-square&amp;logo=tailscale&amp;logoColor=white">
+        <img alt="Cloudflare" src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&amp;logo=cloudflare&amp;logoColor=white">
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⚙️ Automatización y datos</h3>
+      <p>Integración de servicios y optimización de procesos.</p>
+      <p>
+        <img alt="Home Assistant" src="https://img.shields.io/badge/Home%20Assistant-18BCF2?style=flat-square&amp;logo=homeassistant&amp;logoColor=white">
+        <img alt="n8n" src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&amp;logo=n8n&amp;logoColor=white">
+        <img alt="MariaDB" src="https://img.shields.io/badge/MariaDB-003545?style=flat-square&amp;logo=mariadb&amp;logoColor=white">
+        <img alt="Redis" src="https://img.shields.io/badge/Redis-FF4438?style=flat-square&amp;logo=redis&amp;logoColor=white">
+        <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&amp;logo=githubactions&amp;logoColor=white">
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧠 Inteligencia artificial y sistemas multiagente</h3>
+      <p>Colaboración, persistencia del conocimiento e ingeniería de contexto.</p>
+      <p>
+        <img alt="OpenAI" src="https://img.shields.io/badge/OpenAI-343434?style=flat-square&amp;logoColor=white">
+        <img alt="Claude" src="https://img.shields.io/badge/Claude-B56A47?style=flat-square&amp;logo=claude&amp;logoColor=white">
+        <img alt="Gemini" src="https://img.shields.io/badge/Gemini-4285F4?style=flat-square&amp;logo=googlegemini&amp;logoColor=white">
+        <img alt="MCP" src="https://img.shields.io/badge/MCP-555555?style=flat-square&amp;logoColor=white">
+        <img alt="Multi-Agent Systems" src="https://img.shields.io/badge/Multi--Agent%20Systems-7C3AED?style=flat-square&amp;logoColor=white">
+        <img alt="Context Engineering" src="https://img.shields.io/badge/Context%20Engineering-2563EB?style=flat-square&amp;logoColor=white">
+        <img alt="AI Memory" src="https://img.shields.io/badge/AI%20Memory-0F766E?style=flat-square&amp;logoColor=white">
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🏭 Software industrial</h3>
+      <p>Soluciones y herramientas para entornos de ingeniería.</p>
+      <p>
+        <img alt="Siemens" src="https://img.shields.io/badge/Siemens-009999?style=flat-square&amp;logo=siemens&amp;logoColor=white">
+        <img alt="Designcenter NX" src="https://img.shields.io/badge/Designcenter%20NX-009999?style=flat-square">
+        <img alt="Simcenter 3D" src="https://img.shields.io/badge/Simcenter%203D-005F87?style=flat-square">
+        <img alt="Moldex3D" src="https://img.shields.io/badge/Moldex3D-ED1C24?style=flat-square">
+        <img alt="FlexNet" src="https://img.shields.io/badge/FlexNet-4B5563?style=flat-square">
+        <img alt="Solid Edge" src="https://img.shields.io/badge/Solid%20Edge-009999?style=flat-square">
+        <img alt="Teamcenter" src="https://img.shields.io/badge/Teamcenter-009999?style=flat-square">
+        <img alt="VI-GRADE" src="https://img.shields.io/badge/VI--GRADE-005F87?style=flat-square">
+        <img alt="NPro" src="https://img.shields.io/badge/NPro-475569?style=flat-square">
+        <img alt="STAR CCM+" src="https://img.shields.io/badge/STAR%20CCM%2B-005F87?style=flat-square">
+        <img alt="Amesim" src="https://img.shields.io/badge/Amesim-005F87?style=flat-square">
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🛠️ Maker y experimentación</h3>
+      <p>Del mundo digital al mundo físico.</p>
+      <p>
+        <img alt="Raspberry Pi" src="https://img.shields.io/badge/Raspberry%20Pi-C51A4A?style=flat-square&amp;logo=raspberrypi&amp;logoColor=white">
+        <img alt="Bambu Lab" src="https://img.shields.io/badge/Bambu%20Lab-00AE42?style=flat-square&amp;logo=bambulab&amp;logoColor=white">
+        <img alt="Impresión 3D" src="https://img.shields.io/badge/Impresi%C3%B3n%203D-475569?style=flat-square">
+        <img alt="Hardware" src="https://img.shields.io/badge/Hardware-2563EB?style=flat-square">
+        <img alt="Electrónica" src="https://img.shields.io/badge/Electr%C3%B3nica-D97706?style=flat-square">
+        <img alt="IoT" src="https://img.shields.io/badge/IoT-7C3AED?style=flat-square">
+      </p>
+    </td>
+  </tr>
+</table>
 
 ---
 
