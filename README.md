@@ -80,9 +80,10 @@ Mi espacio de investigación, desarrollo y experimentación tecnológica. Proyec
     <td colspan="2" width="100%" valign="top">
       <h3>🧠 DeXon AI Memory</h3>
       <p><sub>Proyecto principal</sub></p>
-      <p>Arquitectura de memoria externa persistente y compartida entre asistentes de IA, independiente del modelo.</p>
-      <p>Diseñada para recuperar contexto entre sesiones, conservar decisiones y aprendizajes, y facilitar la colaboración multiagente mediante Git, Markdown y protocolos de trabajo compartidos.</p>
-      <p>Integra gestión del conocimiento, trazabilidad de cambios, auditoría y consolidación de información.</p>
+      <p><strong>Arquitectura de memoria externa persistente, versionada y compartida para sistemas multiagente de IA, independiente del modelo y bajo control humano.</strong></p>
+      <p>Nace de una necesidad real: dar continuidad al trabajo con distintos asistentes de IA sin perder el contexto, las decisiones ni el conocimiento adquirido entre sesiones.</p>
+      <p>Combina Git, Markdown, ingeniería de contexto y protocolos de trabajo compartidos para construir una base de conocimiento común, coordinar relevos entre agentes y conservar la trazabilidad de su evolución.</p>
+      <p>La arquitectura ya se utiliza en proyectos reales y continúa evolucionando con mecanismos de consolidación del conocimiento y el desarrollo de un auditor propio orientado a detectar pérdidas de información y evaluar su conservación antes de aceptar cambios.</p>
       <p><img alt="Multiagente" src="https://img.shields.io/badge/Multiagente-7C3AED?style=flat-square&amp;logoColor=white"> <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat-square&amp;logo=git&amp;logoColor=white"> <img alt="GitHub" src="https://img.shields.io/badge/GitHub-24292F?style=flat-square&amp;logo=github&amp;logoColor=white"> <img alt="Markdown" src="https://img.shields.io/badge/Markdown-353535?style=flat-square&amp;logo=markdown&amp;logoColor=white"></p>
       <p>🟢 <sub>En uso y evolución</sub> · 🔒 <sub>Repositorio privado</sub></p>
     </td>
