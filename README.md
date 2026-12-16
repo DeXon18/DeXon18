@@ -79,14 +79,20 @@ Mi espacio de investigación, desarrollo y experimentación tecnológica. Proyec
   <tr>
     <td colspan="2" width="100%" valign="top">
       <h3>🧠 DeXon AI Memory</h3>
-      <p><sub>Proyecto principal</sub></p>
+      <p><sub>Proyecto principal · Arquitectura multiagente</sub></p>
       <p><strong>Arquitectura de memoria externa persistente, versionada y compartida para sistemas multiagente de IA, independiente del modelo y bajo control humano.</strong></p>
-      <p>Nace de una necesidad real: dar continuidad al trabajo con distintos asistentes de IA sin perder el contexto, las decisiones ni el conocimiento adquirido entre sesiones.</p>
-      <p>Combina Git, Markdown, ingeniería de contexto y protocolos de trabajo compartidos para construir una base de conocimiento común, coordinar relevos entre agentes y conservar la trazabilidad de su evolución.</p>
-      <p>La arquitectura ya se utiliza en proyectos reales e incorpora un auditor propio de conservación del conocimiento, desarrollado y validado mediante pruebas independientes para detectar pérdidas de información y evaluar los cambios de la memoria.</p>
-      <p>Su evolución, <strong>Memory Guardian</strong>, ya está desplegada sobre Proxmox VE como sistema de custodia y auditoría independiente del repositorio. Compara los cambios con una referencia de confianza, genera informes sellados y dispone de auditorías diarias programadas en modo observación. La actualización de la referencia de confianza permanece bajo aprobación humana.</p>
-      <p><img alt="Multiagente" src="https://img.shields.io/badge/Multiagente-7C3AED?style=flat-square&amp;logoColor=white"> <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat-square&amp;logo=git&amp;logoColor=white"> <img alt="GitHub" src="https://img.shields.io/badge/GitHub-24292F?style=flat-square&amp;logo=github&amp;logoColor=white"> <img alt="Markdown" src="https://img.shields.io/badge/Markdown-353535?style=flat-square&amp;logo=markdown&amp;logoColor=white"></p>
-      <p>🟢 <sub>En uso y evolución</sub> · 🔒 <sub>Repositorio privado</sub></p>
+      <p>Nace de una necesidad real: construir una colaboración duradera entre personas y asistentes de IA, preservando el contexto, las decisiones, el conocimiento adquirido y la continuidad del trabajo más allá de cada conversación.</p>
+      <p>Combina Git, Markdown, ingeniería de contexto y protocolos compartidos para establecer una memoria común, coordinar relevos entre asistentes y distribuir responsabilidades según sus capacidades verificadas.</p>
+      <p>Con la finalización de <strong>Proyecto Faro</strong>, la arquitectura alcanza un estado operativo de colaboración multiagente, incorporando mecanismos de recuperación selectiva del contexto, coordinación entre asistentes, escrituras controladas, auditoría independiente y supervisión humana.</p>
+      <p>La protección del conocimiento se apoya en dos componentes propios:</p>
+      <ul>
+        <li><strong>Memory Auditor:</strong> motor de auditoría diseñado para detectar pérdidas de información, evaluar la conservación del conocimiento y analizar los cambios de la memoria.</li>
+        <li><strong>Memory Guardian:</strong> sistema independiente de custodia y auditoría desplegado sobre Proxmox VE, con referencias de confianza, aislamiento de ejecución, informes sellados, auditorías diarias automatizadas en modo observación y promoción de nuevas bases de confianza bajo aprobación humana.</li>
+      </ul>
+      <p>La arquitectura se utiliza en proyectos reales y evoluciona hacia un ecosistema de colaboración entre diferentes modelos, asistentes y entornos de ejecución, sin depender de un único proveedor.</p>
+      <p><strong>La memoria pertenece al usuario. Los modelos evolucionan. El conocimiento permanece.</strong></p>
+      <p><img alt="Multiagente" src="https://img.shields.io/badge/Multiagente-7C3AED?style=flat-square&amp;logoColor=white"> <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat-square&amp;logo=git&amp;logoColor=white"> <img alt="GitHub" src="https://img.shields.io/badge/GitHub-24292F?style=flat-square&amp;logo=github&amp;logoColor=white"> <img alt="Markdown" src="https://img.shields.io/badge/Markdown-353535?style=flat-square&amp;logo=markdown&amp;logoColor=white"> <img alt="Proxmox" src="https://img.shields.io/badge/Proxmox-E57000?style=flat-square&amp;logo=proxmox&amp;logoColor=white"> <img alt="Human Controlled" src="https://img.shields.io/badge/Human%20Controlled-2563EB?style=flat-square"> <img alt="Faro" src="https://img.shields.io/badge/Faro-Operational-16A34A?style=flat-square"></p>
+      <p>🟢 <sub>Operativo y en evolución</sub> · 🛡️ <sub>Custodia independiente</sub> · 🔒 <sub>Repositorio privado</sub></p>
     </td>
   </tr>
   <tr>
