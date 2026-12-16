@@ -83,9 +83,9 @@ Mi espacio de investigación, desarrollo y experimentación tecnológica. Proyec
       <p><strong>Arquitectura de memoria externa persistente, versionada y compartida para sistemas multiagente de IA, independiente del modelo y bajo control humano.</strong></p>
       <p>Nace de una necesidad real: construir una colaboración duradera entre personas y asistentes de IA, preservando el contexto, las decisiones, el conocimiento adquirido y la continuidad del trabajo más allá de cada conversación.</p>
       <p>Combina Git, Markdown, ingeniería de contexto y protocolos compartidos para establecer una memoria común, coordinar relevos entre asistentes y distribuir responsabilidades según sus capacidades verificadas.</p>
-      <p>Con la finalización de <strong>Proyecto Faro</strong>, la arquitectura alcanza un estado operativo de colaboración multiagente, incorporando mecanismos de recuperación selectiva del contexto, coordinación entre asistentes, escrituras controladas, auditoría independiente y supervisión humana.</p>
-      <p>La protección del conocimiento se apoya en dos componentes propios:</p>
+      <p>La arquitectura se articula en tres iniciativas complementarias:</p>
       <ul>
+        <li><strong>Proyecto Faro:</strong> iniciativa de validación e integración de la colaboración multiagente, completada en diciembre de 2026. Establece mecanismos de recuperación selectiva del contexto, continuidad entre sesiones, coordinación de asistentes, distribución de responsabilidades según capacidades verificadas y operaciones controladas bajo supervisión humana.</li>
         <li><strong>Memory Auditor:</strong> motor de auditoría diseñado para detectar pérdidas de información, evaluar la conservación del conocimiento y analizar los cambios de la memoria.</li>
         <li><strong>Memory Guardian:</strong> sistema independiente de custodia y auditoría desplegado sobre Proxmox VE, con referencias de confianza, aislamiento de ejecución, informes sellados, auditorías diarias automatizadas en modo observación y promoción de nuevas bases de confianza bajo aprobación humana.</li>
       </ul>
